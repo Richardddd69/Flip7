@@ -1,0 +1,5 @@
+{
+  "name": "Flip7 Score Calculator",
+  "description": "An interactive score calculator for four players of the Flip7 card game. Easily track scores, add points, and identify the winner in real-time with a clean and responsive interface.",
+  "requestFramePermissions": []
+}
